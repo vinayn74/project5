@@ -47,17 +47,16 @@ button{
     box-shadow: 0 5px 10px rgb(105, 100, 100);
     color: white;
     margin-bottom: 20px;
+    margin-right: 20px;
 }
 button:active{
     transform: translateY(2px) scale(.99);
 }
 #b1{
     background: rgb(196, 52, 52);
-    margin-right: 20px;
 }
 #b2{
     background: rgb(71, 71, 164);
-    margin-right: 20px;
 }
 #b3{
     background: rgb(95, 154, 95);
